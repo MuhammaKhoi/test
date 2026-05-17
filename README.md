@@ -1,1 +1,2 @@
-# test
+# Gerbang AND menghasilkan output HIGH (1) HANYA jika SEMUA inputnya bernilai HIGH (1). Jika salah satu atau semua input bernilai LOW (0), maka outputnya pasti LOW (0). Gerbang ini bekerja seperti dua saklar yang dirangkai seri — lampu hanya menyala jika kedua saklar dalam kondisi ON.
+<img width="309" height="388" alt="Screenshot 2026-05-11 164738" src="https://github.com/user-attachments/assets/4c914a28-288e-4e1c-b169-6b22ffe41f3d" />
